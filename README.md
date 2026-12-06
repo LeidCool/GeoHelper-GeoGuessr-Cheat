@@ -1,4 +1,4 @@
-# 🌍 GeoHelper — GeoGuesser Cheat (External Vision Assistant)
+# 🌍 GeoHelper — GeoGuessr Cheat (External Vision Assistant)
 
 Внешний оверлей-помощник для GeoGuessr под Windows на **PyQt6**. Работает полностью **снаружи игры** (не внедряется в браузер, не читает память и не перехватывает трафик): по нажатию горячей клавиши скрывает себя на долю секунды, делает скриншот экрана, отправляет его в Vision-нейросеть (Google Gemini / DeepSeek / OpenAI / OpenRouter / Claude / Ollama) и показывает континент, страну, регион, примерные координаты, интерактивную карту с красной меткой и разбор географических признаков.
 
