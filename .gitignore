@@ -1,0 +1,9 @@
+.env
+settings.json
+error.log
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+screenshots/
